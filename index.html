@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WINNER | Minecraft Team</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">WINNER</div>
+
+        <nav>
+            <a href="#home">خانه</a>
+            <a href="#about">معرفی تیم</a>
+            <a href="#benefits">مزایا</a>
+            <a href="#join">عضویت</a>
+            <a href="#discord">دیسکورد</a>
+        </nav>
+    </header>
+
+
+    <!-- صفحه اصلی -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <div class="pickaxe">⛏️</div>
+
+            <h1>WINNER</h1>
+
+            <h2>به تیم وینر خوش آمدید!</h2>
+
+            <p>
+                اینجا جایی برای بازیکن‌های معمولی نیست...
+                <br>
+                اینجا جاییه که قوی‌ترین‌ها کنار هم جمع میشن.
+            </p>
+
+            <a href="#join" class="main-btn">
+                ⚔️ درخواست عضویت
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- معرفی تیم -->
+    <section id="about" class="section">
+
+        <div class="section-title">
+            <h2>⚔️ درباره تیم WINNER ⚔️</h2>
+        </div>
+
+        <div class="about-box">
+
+            <div class="big-icon">🟩</div>
+
+            <h3>ما یک تیم معمولی نیستیم!</h3>
+
+            <p>
+                WINNER فقط یک تیم نیست؛ ما یک جمع قدرتمند از بازیکن‌هایی
+                هستیم که برای بردن، پیشرفت کردن و ساختن یک امپراتوری بزرگ
+                کنار هم جمع شده‌ایم.
+            </p>
+
+            <p>
+                ما از هیچ‌جا شروع کردیم، اما هدفمون مشخصه:
+                <strong>قوی‌ترین شدن.</strong>
+            </p>
+
+            <p>
+                در WINNER هر عضو بخشی از قدرت تیمه.
+                با همکاری، مهارت و اتحاد می‌تونیم هر رقیبی رو پشت سر بذاریم.
+            </p>
+
+            <div class="quote">
+                👑 با هم بازی می‌کنیم، با هم پیشرفت می‌کنیم و برنده می‌شیم!
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- مزایا -->
+    <section id="benefits" class="section dark-section">
+
+        <div class="section-title">
+            <h2>💎 مزایای عضویت در WINNER 💎</h2>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div>⚔️</div>
+                <h3>تیم قدرتمند</h3>
+                <p>
+                    کنار بازیکن‌های فعال و حرفه‌ای بازی کن و قدرتت رو بیشتر کن.
+                </p>
+            </div>
+
+            <div class="card">
+                <div>🏆</div>
+                <h3>رقابت و پیروزی</h3>
+                <p>
+                    در رقابت‌های تیمی شرکت کن و افتخار کسب کن.
+                </p>
+            </div>
+
+            <div class="card">
+                <div>💰</div>
+                <h3>پیشرفت سریع</h3>
+                <p>
+                    با همکاری اعضای تیم سریع‌تر منابع جمع کن و قوی‌تر شو.
+                </p>
+            </div>
+
+            <div class="card">
+                <div>🤝</div>
+                <h3>رفاقت</h3>
+                <p>
+                    دوستان جدید پیدا کن و یک تیم واقعی و متحد بساز.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="winner-rule">
+
+            <h3>📜 قانون اصلی WINNER</h3>
+
+            <p>
+                در WINNER هیچ بازیکنی تنها نیست؛
+                قدرت ما از اتحاد اعضا ساخته می‌شود.
+            </p>
+
+            <span>
+                احترام + فعالیت + همکاری = WINNER
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- عضویت -->
+    <section id="join" class="section">
+
+        <div class="section-title">
+            <h2>⛏️ درخواست عضویت ⛏️</h2>
+        </div>
+
+        <div class="join-box">
+
+            <!-- اطلاعات اولیه -->
+            <div id="formArea">
+
+                <h3>مشخصات خودت رو وارد کن</h3>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="نام کاربری Minecraft"
+                >
+
+                <input
+                    type="number"
+                    id="age"
+                    placeholder="سن"
+                    min="1"
+                    max="100"
+                >
+
+                <input
+                    type="text"
+                    id="discordName"
+                    placeholder="آیدی Discord"
+                >
+
+                <button
+                    onclick="startQuiz()"
+                    class="minecraft-btn"
+                >
+                    شروع آزمون ⚔️
+                </button>
+
+            </div>
+
+
+            <!-- آزمون -->
+            <div id="quizArea" class="hidden">
+
+                <div class="quiz-header">
+
+                    <h3>🧠 آزمون Minecraft</h3>
+
+                    <p>
+                        برای قبولی باید حداقل ۷ سؤال از ۱۰ سؤال را درست جواب بدهی.
+                    </p>
+
+                </div>
+
+                <form id="quizForm">
+
+                    <div class="question">
+                        <h4>
+                            1. برای ساخت Pickaxe آهنی به چند Iron Ingot نیاز است؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q1" value="2">
+                            2
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="3">
+                            3
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q1" value="4">
+                            4
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            2. برای ساخت Nether Portal از چه چیزی استفاده می‌شود؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q2" value="obsidian">
+                            Obsidian
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="stone">
+                            Stone
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q2" value="iron">
+                            Iron Block
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            3. کدام Mob در حالت عادی منفجر می‌شود؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q3" value="creeper">
+                            Creeper
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="zombie">
+                            Zombie
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q3" value="cow">
+                            Cow
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            4. برای رفتن به The End معمولاً به چه چیزی نیاز داریم؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q4" value="eye">
+                            Eye of Ender
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="diamond">
+                            Diamond
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q4" value="apple">
+                            Apple
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            5. کدام Mob در Nether بسیار معروف است؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q5" value="ghast">
+                            Ghast
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q5" value="chicken">
+                            Chicken
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q5" value="pig">
+                            Pig
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            6. قوی‌ترین نوع زره در این گزینه‌ها کدام است؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q6" value="iron">
+                            Iron
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q6" value="diamond">
+                            Diamond
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q6" value="leather">
+                            Leather
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            7. کدام ابزار برای شکستن چوب مناسب‌تر است؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q7" value="axe">
+                            Axe
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q7" value="shovel">
+                            Shovel
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q7" value="hoe">
+                            Hoe
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            8. اسم باس معروف The End چیست؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q8" value="enderdragon">
+                            Ender Dragon
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q8" value="wither">
+                            Wither
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q8" value="warden">
+                            Warden
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            9. کدام مورد برای ساخت Torch استفاده می‌شود؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q9" value="coal">
+                            Coal
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q9" value="sand">
+                            Sand
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q9" value="diamond">
+                            Diamond
+                        </label>
+                    </div>
+
+
+                    <div class="question">
+                        <h4>
+                            10. کدام Mob در Deep Dark بسیار خطرناک است؟
+                        </h4>
+
+                        <label>
+                            <input type="radio" name="q10" value="warden">
+                            Warden
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q10" value="cow">
+                            Cow
+                        </label>
+
+                        <label>
+                            <input type="radio" name="q10" value="sheep">
+                            Sheep
+                        </label>
+                    </div>
+
+
+                    <button
+                        type="button"
+                        onclick="checkQuiz()"
+                        class="minecraft-btn"
+                    >
+                        بررسی پاسخ‌ها 🏆
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- نتیجه -->
+            <div id="resultArea" class="hidden result">
+
+                <div id="resultIcon"></div>
+
+                <h2 id="resultTitle"></h2>
+
+                <p id="resultMessage"></p>
+
+                <div class="score">
+                    امتیاز شما:
+                    <strong id="score">0</strong>
+                    / 10
+                </div>
+
+                <a
+                    id="discordButton"
+                    href="#discord"
+                    class="minecraft-btn"
+                >
+                    ورود به Discord 💬
+                </a>
+
+                <button
+                    id="retryButton"
+                    onclick="location.reload()"
+                    class="retry-btn"
+                >
+                    تلاش دوباره 🔄
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Discord -->
+    <section id="discord" class="discord-section">
+
+        <div class="discord-icon">💬</div>
+
+        <h2>به Discord ما بپیوند!</h2>
+
+        <p>
+            برای ارتباط با اعضای WINNER، دریافت اخبار تیم
+            و هماهنگی بازی‌ها به سرور Discord ما ملحق شو.
+        </p>
+
+        <!-- لینک Discord خودت را اینجا قرار بده -->
+        <a
+            href="https://discord.com/"
+            target="_blank"
+            class="discord-btn"
+        >
+            🚀 ورود به Discord
+        </a>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-logo">
+            WINNER
+        </div>
+
+        <p>
+            © 2026 WINNER Minecraft Team
+        </p>
+
+        <p class="footer-text">
+            Built for Warriors ⚔️
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

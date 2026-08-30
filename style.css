@@ -1,0 +1,849 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background:
+        linear-gradient(rgba(10, 20, 10, .88), rgba(5, 10, 5, .97)),
+        repeating-linear-gradient(
+            45deg,
+            #172517 0px,
+            #172517 20px,
+            #142014 20px,
+            #142014 40px
+        );
+
+    color: white;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 40px 40px;
+
+    z-index: 0;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    position: fixed;
+
+    top: 0;
+    width: 100%;
+
+    min-height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 7%;
+
+    background: rgba(5, 10, 5, .94);
+
+    border-bottom: 3px solid #55ff55;
+
+    z-index: 1000;
+
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 30px;
+
+    font-weight: 900;
+
+    color: #55ff55;
+
+    text-shadow:
+        3px 3px #111,
+        0 0 15px #21ff21;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: #ddd;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.navbar nav a:hover {
+    color: #55ff55;
+
+    text-shadow:
+        0 0 10px #55ff55;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    padding: 130px 20px 70px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.45),
+            rgba(0,0,0,.82)
+        ),
+        radial-gradient(
+            circle at center,
+            #285e28,
+            #071007 70%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    animation: heroAppear 1.2s ease;
+}
+
+.pickaxe {
+    font-size: 70px;
+
+    animation: swing 2s infinite;
+}
+
+.hero h1 {
+    font-size: clamp(70px, 14vw, 170px);
+
+    font-weight: 900;
+
+    color: #55ff55;
+
+    letter-spacing: 10px;
+
+    text-shadow:
+        7px 7px #111,
+        0 0 20px #2aff2a,
+        0 0 50px rgba(0,255,0,.4);
+}
+
+.hero h2 {
+    font-size: clamp(25px, 4vw, 45px);
+
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ddd;
+
+    font-size: 18px;
+
+    line-height: 2;
+
+    margin-bottom: 35px;
+}
+
+
+/* BUTTONS */
+
+.main-btn,
+.minecraft-btn,
+.discord-btn,
+.retry-btn {
+
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    border: 3px solid #111;
+
+    background: #55aa55;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 0 #245024,
+        0 0 15px rgba(85,255,85,.3);
+
+    transition: .2s;
+}
+
+.main-btn:hover,
+.minecraft-btn:hover,
+.discord-btn:hover {
+
+    transform: translateY(-5px);
+
+    background: #66cc66;
+
+    box-shadow:
+        0 10px 0 #245024,
+        0 0 30px rgba(85,255,85,.7);
+}
+
+.main-btn:active,
+.minecraft-btn:active {
+
+    transform: translateY(3px);
+
+    box-shadow:
+        0 3px 0 #245024;
+}
+
+
+/* SECTIONS */
+
+.section {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 110px 25px;
+}
+
+.dark-section {
+
+    max-width: none;
+
+    padding-left: 7%;
+    padding-right: 7%;
+
+    background: rgba(0,0,0,.25);
+}
+
+.section-title {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+
+    color: #55ff55;
+
+    font-size: clamp(28px, 5vw, 45px);
+
+    text-shadow:
+        3px 3px #111;
+}
+
+
+/* ABOUT */
+
+.about-box {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 45px;
+
+    background: rgba(15,25,15,.95);
+
+    border: 3px solid #356b35;
+
+    box-shadow:
+        0 0 35px rgba(0,255,0,.12);
+
+    text-align: center;
+}
+
+.big-icon {
+
+    font-size: 70px;
+
+    margin-bottom: 15px;
+}
+
+.about-box h3 {
+
+    font-size: 30px;
+
+    color: #55ff55;
+
+    margin-bottom: 25px;
+}
+
+.about-box p {
+
+    line-height: 2.2;
+
+    color: #ddd;
+
+    margin-bottom: 15px;
+}
+
+.about-box strong {
+
+    color: #ffd700;
+}
+
+.quote {
+
+    margin-top: 30px;
+
+    padding: 20px;
+
+    border-right: 5px solid #55ff55;
+
+    background: #101910;
+
+    color: #9cff9c;
+
+    font-weight: 700;
+}
+
+
+/* CARDS */
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.card {
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    background: #101810;
+
+    border: 2px solid #294d29;
+
+    transition: .3s;
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: #55ff55;
+
+    box-shadow:
+        0 0 25px rgba(85,255,85,.2);
+}
+
+.card div {
+
+    font-size: 50px;
+
+    margin-bottom: 15px;
+}
+
+.card h3 {
+
+    color: #55ff55;
+
+    margin-bottom: 15px;
+}
+
+.card p {
+
+    color: #bbb;
+
+    line-height: 1.9;
+}
+
+
+/* RULE */
+
+.winner-rule {
+
+    max-width: 900px;
+
+    margin: 60px auto 0;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border: 3px dashed #55ff55;
+
+    background: rgba(20,40,20,.6);
+}
+
+.winner-rule h3 {
+
+    color: #ffd700;
+
+    margin-bottom: 15px;
+}
+
+.winner-rule p {
+
+    color: #ddd;
+
+    margin-bottom: 15px;
+}
+
+.winner-rule span {
+
+    color: #55ff55;
+
+    font-weight: 900;
+}
+
+
+/* JOIN */
+
+.join-box {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    background: rgba(8,15,8,.96);
+
+    border: 3px solid #55ff55;
+
+    box-shadow:
+        0 0 40px rgba(85,255,85,.12);
+}
+
+.join-box h3 {
+
+    color: #55ff55;
+
+    font-size: 25px;
+
+    margin-bottom: 25px;
+}
+
+.join-box input {
+
+    width: 100%;
+
+    padding: 17px;
+
+    margin-bottom: 15px;
+
+    background: #111;
+
+    border: 2px solid #333;
+
+    color: white;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 16px;
+}
+
+.join-box input:focus {
+
+    border-color: #55ff55;
+
+    box-shadow:
+        0 0 10px rgba(85,255,85,.3);
+}
+
+
+/* QUIZ */
+
+.hidden {
+    display: none !important;
+}
+
+.quiz-header {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.quiz-header p {
+
+    color: #bbb;
+}
+
+.question {
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    background: #111911;
+
+    border: 2px solid #263c26;
+}
+
+.question h4 {
+
+    margin-bottom: 20px;
+
+    color: white;
+}
+
+.question label {
+
+    display: block;
+
+    padding: 12px;
+
+    margin: 8px 0;
+
+    background: #192219;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.question label:hover {
+
+    background: #263c26;
+}
+
+.question input {
+
+    width: auto;
+
+    margin-left: 10px;
+}
+
+
+/* RESULT */
+
+.result {
+
+    text-align: center;
+
+    animation: resultAppear .7s ease;
+}
+
+#resultIcon {
+
+    font-size: 80px;
+
+    margin-bottom: 20px;
+}
+
+#resultTitle {
+
+    font-size: 35px;
+
+    color: #55ff55;
+
+    margin-bottom: 20px;
+}
+
+#resultMessage {
+
+    color: #ddd;
+
+    line-height: 2;
+
+    margin-bottom: 20px;
+}
+
+.score {
+
+    font-size: 25px;
+
+    color: #ffd700;
+
+    margin-bottom: 30px;
+}
+
+.retry-btn {
+
+    background: #555;
+
+    box-shadow:
+        0 6px 0 #222;
+
+    margin-right: 10px;
+}
+
+
+/* DISCORD */
+
+.discord-section {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    padding: 100px 25px;
+
+    background:
+        linear-gradient(
+            rgba(40,20,80,.75),
+            rgba(10,5,20,.95)
+        );
+
+    border-top: 3px solid #5865F2;
+}
+
+.discord-icon {
+
+    font-size: 70px;
+}
+
+.discord-section h2 {
+
+    font-size: 40px;
+
+    margin: 20px 0;
+}
+
+.discord-section p {
+
+    color: #ccc;
+
+    max-width: 650px;
+
+    margin: auto auto 30px;
+
+    line-height: 2;
+}
+
+.discord-btn {
+
+    background: #5865F2;
+
+    box-shadow:
+        0 6px 0 #303b9b;
+}
+
+.discord-btn:hover {
+
+    background: #6875ff;
+}
+
+
+/* FOOTER */
+
+footer {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background: #050805;
+
+    border-top: 2px solid #1e351e;
+}
+
+.footer-logo {
+
+    font-size: 40px;
+
+    font-weight: 900;
+
+    color: #55ff55;
+
+    text-shadow:
+        3px 3px #000;
+}
+
+footer p {
+
+    color: #777;
+
+    margin-top: 10px;
+}
+
+.footer-text {
+
+    color: #55ff55 !important;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes swing {
+
+    0%, 100% {
+        transform: rotate(-15deg);
+    }
+
+    50% {
+        transform: rotate(15deg);
+    }
+}
+
+@keyframes heroAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes resultAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+    .navbar {
+
+        height: auto;
+
+        padding: 15px 20px;
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .navbar nav {
+
+        gap: 12px;
+
+        justify-content: center;
+    }
+
+    .navbar nav a {
+
+        font-size: 13px;
+    }
+
+    .hero {
+
+        padding-top: 160px;
+    }
+
+    .cards {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .hero h1 {
+
+        letter-spacing: 4px;
+    }
+
+    .hero p {
+
+        font-size: 15px;
+    }
+
+    .section {
+
+        padding: 80px 15px;
+    }
+
+    .about-box,
+    .join-box {
+
+        padding: 25px 15px;
+    }
+
+    .cards {
+
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+
+        font-size: 25px;
+    }
+
+    .question {
+
+        padding: 18px 12px;
+    }
+
+    .retry-btn {
+
+        margin-right: 0;
+
+        margin-top: 15px;
+    }
+}
