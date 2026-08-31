@@ -1,0 +1,1420 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background:
+        linear-gradient(rgba(10, 20, 10, .88), rgba(5, 10, 5, .97)),
+        repeating-linear-gradient(
+            45deg,
+            #172517 0px,
+            #172517 20px,
+            #142014 20px,
+            #142014 40px
+        );
+
+    color: white;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    pointer-events: none;
+
+    background-image:
+        linear-gradient(
+            rgba(255,255,255,.025) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,.025) 1px,
+            transparent 1px
+        );
+
+    background-size: 40px 40px;
+
+    z-index: 0;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    position: fixed;
+
+    top: 0;
+    width: 100%;
+
+    min-height: 70px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 7%;
+
+    background: rgba(5, 10, 5, .94);
+
+    border-bottom: 3px solid #55ff55;
+
+    z-index: 1000;
+
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-size: 30px;
+
+    font-weight: 900;
+
+    color: #55ff55;
+
+    text-shadow:
+        3px 3px #111,
+        0 0 15px #21ff21;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    color: #ddd;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.navbar nav a:hover {
+    color: #55ff55;
+
+    text-shadow:
+        0 0 10px #55ff55;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    padding: 130px 20px 70px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,.45),
+            rgba(0,0,0,.82)
+        ),
+        radial-gradient(
+            circle at center,
+            #285e28,
+            #071007 70%
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    animation: heroAppear 1.2s ease;
+}
+
+.pickaxe {
+    font-size: 70px;
+
+    animation: swing 2s infinite;
+}
+
+.hero h1 {
+    font-size: clamp(70px, 14vw, 170px);
+
+    font-weight: 900;
+
+    color: #55ff55;
+
+    letter-spacing: 10px;
+
+    text-shadow:
+        7px 7px #111,
+        0 0 20px #2aff2a,
+        0 0 50px rgba(0,255,0,.4);
+}
+
+.hero h2 {
+    font-size: clamp(25px, 4vw, 45px);
+
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ddd;
+
+    font-size: 18px;
+
+    line-height: 2;
+
+    margin-bottom: 35px;
+}
+
+
+/* BUTTONS */
+
+.main-btn,
+.minecraft-btn,
+.discord-btn,
+.retry-btn {
+
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    border: 3px solid #111;
+
+    background: #55aa55;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-family: inherit;
+
+    font-size: 17px;
+
+    font-weight: 900;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 6px 0 #245024,
+        0 0 15px rgba(85,255,85,.3);
+
+    transition: .2s;
+}
+
+.main-btn:hover,
+.minecraft-btn:hover,
+.discord-btn:hover {
+
+    transform: translateY(-5px);
+
+    background: #66cc66;
+
+    box-shadow:
+        0 10px 0 #245024,
+        0 0 30px rgba(85,255,85,.7);
+}
+
+.main-btn:active,
+.minecraft-btn:active {
+
+    transform: translateY(3px);
+
+    box-shadow:
+        0 3px 0 #245024;
+}
+
+
+/* SECTIONS */
+
+.section {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 110px 25px;
+}
+
+.dark-section {
+
+    max-width: none;
+
+    padding-left: 7%;
+    padding-right: 7%;
+
+    background: rgba(0,0,0,.25);
+}
+
+.section-title {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+
+    color: #55ff55;
+
+    font-size: clamp(28px, 5vw, 45px);
+
+    text-shadow:
+        3px 3px #111;
+}
+
+
+/* ABOUT */
+
+.about-box {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 45px;
+
+    background: rgba(15,25,15,.95);
+
+    border: 3px solid #356b35;
+
+    box-shadow:
+        0 0 35px rgba(0,255,0,.12);
+
+    text-align: center;
+}
+
+.big-icon {
+
+    font-size: 70px;
+
+    margin-bottom: 15px;
+}
+
+.about-box h3 {
+
+    font-size: 30px;
+
+    color: #55ff55;
+
+    margin-bottom: 25px;
+}
+
+.about-box p {
+
+    line-height: 2.2;
+
+    color: #ddd;
+
+    margin-bottom: 15px;
+}
+
+.about-box strong {
+
+    color: #ffd700;
+}
+
+.quote {
+
+    margin-top: 30px;
+
+    padding: 20px;
+
+    border-right: 5px solid #55ff55;
+
+    background: #101910;
+
+    color: #9cff9c;
+
+    font-weight: 700;
+}
+
+
+/* CARDS */
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.card {
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    background: #101810;
+
+    border: 2px solid #294d29;
+
+    transition: .3s;
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: #55ff55;
+
+    box-shadow:
+        0 0 25px rgba(85,255,85,.2);
+}
+
+.card div {
+
+    font-size: 50px;
+
+    margin-bottom: 15px;
+}
+
+.card h3 {
+
+    color: #55ff55;
+
+    margin-bottom: 15px;
+}
+
+.card p {
+
+    color: #bbb;
+
+    line-height: 1.9;
+}
+
+
+/* RULE */
+
+.winner-rule {
+
+    max-width: 900px;
+
+    margin: 60px auto 0;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border: 3px dashed #55ff55;
+
+    background: rgba(20,40,20,.6);
+}
+
+.winner-rule h3 {
+
+    color: #ffd700;
+
+    margin-bottom: 15px;
+}
+
+.winner-rule p {
+
+    color: #ddd;
+
+    margin-bottom: 15px;
+}
+
+.winner-rule span {
+
+    color: #55ff55;
+
+    font-weight: 900;
+}
+
+
+/* JOIN */
+
+.join-box {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 40px;
+
+    background: rgba(8,15,8,.96);
+
+    border: 3px solid #55ff55;
+
+    box-shadow:
+        0 0 40px rgba(85,255,85,.12);
+}
+
+.join-box h3 {
+
+    color: #55ff55;
+
+    font-size: 25px;
+
+    margin-bottom: 25px;
+}
+
+.join-box input {
+
+    width: 100%;
+
+    padding: 17px;
+
+    margin-bottom: 15px;
+
+    background: #111;
+
+    border: 2px solid #333;
+
+    color: white;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 16px;
+}
+
+.join-box input:focus {
+
+    border-color: #55ff55;
+
+    box-shadow:
+        0 0 10px rgba(85,255,85,.3);
+}
+
+
+/* QUIZ */
+
+.hidden {
+    display: none !important;
+}
+
+.quiz-header {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.quiz-header p {
+
+    color: #bbb;
+}
+
+.question {
+
+    padding: 25px;
+
+    margin-bottom: 20px;
+
+    background: #111911;
+
+    border: 2px solid #263c26;
+}
+
+.question h4 {
+
+    margin-bottom: 20px;
+
+    color: white;
+}
+
+.question label {
+
+    display: block;
+
+    padding: 12px;
+
+    margin: 8px 0;
+
+    background: #192219;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.question label:hover {
+
+    background: #263c26;
+}
+
+.question input {
+
+    width: auto;
+
+    margin-left: 10px;
+}
+
+
+/* RESULT */
+
+.result {
+
+    text-align: center;
+
+    animation: resultAppear .7s ease;
+}
+
+#resultIcon {
+
+    font-size: 80px;
+
+    margin-bottom: 20px;
+}
+
+#resultTitle {
+
+    font-size: 35px;
+
+    color: #55ff55;
+
+    margin-bottom: 20px;
+}
+
+#resultMessage {
+
+    color: #ddd;
+
+    line-height: 2;
+
+    margin-bottom: 20px;
+}
+
+.score {
+
+    font-size: 25px;
+
+    color: #ffd700;
+
+    margin-bottom: 30px;
+}
+
+.retry-btn {
+
+    background: #555;
+
+    box-shadow:
+        0 6px 0 #222;
+
+    margin-right: 10px;
+}
+
+
+/* DISCORD */
+
+.discord-section {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    padding: 100px 25px;
+
+    background:
+        linear-gradient(
+            rgba(40,20,80,.75),
+            rgba(10,5,20,.95)
+        );
+
+    border-top: 3px solid #5865F2;
+}
+
+.discord-icon {
+
+    font-size: 70px;
+}
+
+.discord-section h2 {
+
+    font-size: 40px;
+
+    margin: 20px 0;
+}
+
+.discord-section p {
+
+    color: #ccc;
+
+    max-width: 650px;
+
+    margin: auto auto 30px;
+
+    line-height: 2;
+}
+
+.discord-btn {
+
+    background: #5865F2;
+
+    box-shadow:
+        0 6px 0 #303b9b;
+}
+
+.discord-btn:hover {
+
+    background: #6875ff;
+}
+
+
+/* FOOTER */
+
+footer {
+
+    position: relative;
+
+    z-index: 2;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background: #050805;
+
+    border-top: 2px solid #1e351e;
+}
+
+.footer-logo {
+
+    font-size: 40px;
+
+    font-weight: 900;
+
+    color: #55ff55;
+
+    text-shadow:
+        3px 3px #000;
+}
+
+footer p {
+
+    color: #777;
+
+    margin-top: 10px;
+}
+
+.footer-text {
+
+    color: #55ff55 !important;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes swing {
+
+    0%, 100% {
+        transform: rotate(-15deg);
+    }
+
+    50% {
+        transform: rotate(15deg);
+    }
+}
+
+@keyframes heroAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes resultAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+    .navbar {
+
+        height: auto;
+
+        padding: 15px 20px;
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .navbar nav {
+
+        gap: 12px;
+
+        justify-content: center;
+    }
+
+    .navbar nav a {
+
+        font-size: 13px;
+    }
+
+    .hero {
+
+        padding-top: 160px;
+    }
+
+    .cards {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    .hero h1 {
+
+        letter-spacing: 4px;
+    }
+
+    .hero p {
+
+        font-size: 15px;
+    }
+
+    .section {
+
+        padding: 80px 15px;
+    }
+
+    .about-box,
+    .join-box {
+
+        padding: 25px 15px;
+    }
+
+    .cards {
+
+        grid-template-columns: 1fr;
+    }
+
+    .section-title h2 {
+
+        font-size: 25px;
+    }
+
+    .question {
+
+        padding: 18px 12px;
+    }
+
+    .retry-btn {
+
+        margin-right: 0;
+
+        margin-top: 15px;
+    }
+}
+/* =====================================================
+   WINNER RANKS
+===================================================== */
+
+.ranks-section {
+
+    position: relative;
+
+    padding: 120px 6%;
+
+    background:
+        radial-gradient(
+            circle at 50% 10%,
+            rgba(80, 255, 100, .08),
+            transparent 40%
+        ),
+        #050805;
+
+    overflow: hidden;
+}
+
+
+/* TITLE */
+
+.ranks-title {
+
+    text-align: center;
+
+    margin-bottom: 70px;
+}
+
+.ranks-title h2 {
+
+    font-size: clamp(35px, 6vw, 70px);
+
+    color: #55ff55;
+
+    text-shadow:
+        0 0 10px #55ff55,
+        0 0 30px #8a2be2,
+        4px 4px #000;
+
+    margin-bottom: 15px;
+}
+
+.ranks-title p {
+
+    color: #aaa;
+
+    font-size: 18px;
+
+    letter-spacing: 3px;
+
+    font-style: italic;
+}
+
+.title-line {
+
+    width: 180px;
+
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #55ff55,
+            #9d32ff,
+            transparent
+        );
+
+    margin: 15px auto;
+}
+
+
+/* CONTAINER */
+
+.rank-container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 35px;
+}
+
+
+/* CARD */
+
+.rank-card {
+
+    position: relative;
+
+    min-height: 250px;
+
+    padding: 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+    background: #0c110c;
+
+    border: 3px solid;
+
+    overflow: hidden;
+
+    transition:
+        transform .4s ease,
+        box-shadow .4s ease;
+
+    cursor: pointer;
+}
+
+
+/* Hover */
+
+.rank-card:hover {
+
+    transform:
+        scale(1.035)
+        translateY(-8px);
+
+}
+
+
+/* BADGE */
+
+.rank-badge {
+
+    width: 145px;
+
+    height: 145px;
+
+    min-width: 145px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 80px;
+
+    background: rgba(0,0,0,.5);
+
+    border: 4px solid;
+
+    box-shadow:
+        inset 0 0 25px rgba(255,255,255,.08);
+
+    transition: .4s;
+
+}
+
+.rank-card:hover .rank-badge {
+
+    transform:
+        rotate(-5deg)
+        scale(1.12);
+
+}
+
+
+/* CONTENT */
+
+.rank-content {
+
+    flex: 1;
+}
+
+.rank-number {
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    opacity: .7;
+}
+
+.rank-content h3 {
+
+    font-size: 38px;
+
+    margin: 5px 0;
+
+    text-shadow:
+        3px 3px #000;
+}
+
+.rank-power {
+
+    font-size: 20px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 18px;
+}
+
+
+/* MEMBERS */
+
+.members {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+}
+
+.member {
+
+    position: relative;
+
+    padding: 10px 15px;
+
+    background: rgba(0,0,0,.5);
+
+    border: 1px solid rgba(255,255,255,.1);
+
+    color: #eee;
+
+    font-family: monospace;
+
+    font-size: 15px;
+
+    transform:
+        translateX(30px);
+
+    opacity: .55;
+
+    transition:
+        transform .35s ease,
+        opacity .35s ease;
+
+}
+
+
+/* اعضا هنگام Hover یکی یکی ظاهر میشن */
+
+.rank-card:hover .member {
+
+    transform: translateX(0);
+
+    opacity: 1;
+}
+
+.rank-card:hover .member:nth-child(1) {
+    transition-delay: .05s;
+}
+
+.rank-card:hover .member:nth-child(2) {
+    transition-delay: .12s;
+}
+
+.rank-card:hover .member:nth-child(3) {
+    transition-delay: .19s;
+}
+
+.rank-card:hover .member:nth-child(4) {
+    transition-delay: .26s;
+}
+
+.rank-card:hover .member:nth-child(5) {
+    transition-delay: .33s;
+}
+
+.rank-card:hover .member:nth-child(6) {
+    transition-delay: .40s;
+}
+
+.member span {
+
+    margin-left: 8px;
+
+    opacity: .5;
+}
+
+
+/* =====================================================
+   DRAGON
+===================================================== */
+
+.dragon {
+
+    border-color: #8d35ff;
+
+    background:
+        radial-gradient(
+            circle at 15% 50%,
+            rgba(0,255,100,.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #17052a,
+            #071d13,
+            #12051f
+        );
+
+    box-shadow:
+        0 0 20px rgba(130,40,255,.4),
+        inset 0 0 40px rgba(0,255,100,.05);
+
+    animation: dragonGlow 3s infinite alternate;
+}
+
+.dragon .rank-badge {
+
+    border-color: #55ff55;
+
+    color: #55ff55;
+
+    box-shadow:
+        0 0 20px #55ff55,
+        0 0 50px rgba(140,40,255,.6);
+}
+
+.dragon h3 {
+
+    color: #55ff55;
+
+    text-shadow:
+        0 0 10px #55ff55,
+        0 0 25px #8d35ff;
+}
+
+.dragon .rank-power {
+
+    color: #b84cff;
+}
+
+@keyframes dragonGlow {
+
+    from {
+
+        box-shadow:
+            0 0 15px rgba(130,40,255,.3);
+
+    }
+
+    to {
+
+        box-shadow:
+            0 0 35px rgba(130,40,255,.7),
+            0 0 70px rgba(0,255,100,.12);
+
+    }
+
+}
+
+
+/* =====================================================
+   DEMON
+===================================================== */
+
+.demon {
+
+    border-color: #ff3030;
+
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(255,0,0,.2),
+            transparent 40%
+        ),
+        #170606;
+
+    box-shadow:
+        0 0 20px rgba(255,0,0,.25);
+}
+
+.demon .rank-badge {
+
+    border-color: #ff3030;
+
+    box-shadow:
+        0 0 25px #ff2020;
+}
+
+.demon h3 {
+
+    color: #ff3636;
+
+    text-shadow:
+        0 0 15px red;
+}
+
+.demon .rank-power {
+
+    color: #ff3d3d;
+}
+
+
+/* =====================================================
+   KING
+===================================================== */
+
+.king {
+
+    border-color: #ffd700;
+
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(255,215,0,.15),
+            transparent 40%
+        ),
+        #171207;
+
+    box-shadow:
+        0 0 20px rgba(255,215,0,.2);
+}
+
+.king .rank-badge {
+
+    border-color: #ffd700;
+
+    box-shadow:
+        0 0 25px #ffd700;
+}
+
+.king h3 {
+
+    color: #ffd700;
+
+    text-shadow:
+        0 0 15px #ffd700;
+}
+
+.king .rank-power {
+
+    color: #ffd700;
+}
+
+
+/* =====================================================
+   SOLDIER
+===================================================== */
+
+.soldier {
+
+    border-color: #78927a;
+
+    background:
+        linear-gradient(
+            120deg,
+            #101810,
+            #263126
+        );
+}
+
+.soldier .rank-badge {
+
+    border-color: #78927a;
+
+    box-shadow:
+        0 0 20px rgba(120,146,122,.3);
+}
+
+.soldier h3 {
+
+    color: #9bb59e;
+}
+
+.soldier .rank-power {
+
+    color: #78927a;
+}
+
+
+/* =====================================================
+   ARCHER
+===================================================== */
+
+.archer {
+
+    border-color: #6b8e23;
+
+    background:
+        linear-gradient(
+            120deg,
+            #10180d,
+            #20190c
+        );
+}
+
+.archer .rank-badge {
+
+    border-color: #8fbc5a;
+
+    box-shadow:
+        0 0 18px rgba(143,188,90,.25);
+}
+
+.archer h3 {
+
+    color: #9acd32;
+}
+
+.archer .rank-power {
+
+    color: #8fbc5a;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .ranks-section {
+
+        padding:
+            80px 15px;
+    }
+
+    .rank-card {
+
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 30px 18px;
+    }
+
+    .rank-badge {
+
+        width: 120px;
+
+        height: 120px;
+
+        min-width: 120px;
+
+        font-size: 65px;
+    }
+
+    .rank-content h3 {
+
+        font-size: 30px;
+    }
+
+    .members {
+
+        justify-content: center;
+    }
+
+    .member {
+
+        transform:
+            translateY(15px);
+
+    }
+
+    .rank-card:hover .member {
+
+        transform:
+            translateY(0);
+    }
+
+}
